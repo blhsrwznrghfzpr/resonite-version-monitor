@@ -819,6 +819,11 @@
       "manifestId": "2648415308322602958",
       "timestamp": "2026-12-11T16:38:24.189097Z",
       "gameVersion": null
+    },
+    {
+      "manifestId": "6930834054856593988",
+      "timestamp": "2026-12-15T15:43:35.152978Z",
+      "gameVersion": null
     }
   ],
   "prerelease": [
@@ -2532,6 +2537,11 @@
     {
       "manifestId": "2648415308322602958",
       "timestamp": "2026-12-11T16:38:24.189097Z",
+      "gameVersion": null
+    },
+    {
+      "manifestId": "8424848978456839974",
+      "timestamp": "2026-12-15T15:43:35.152978Z",
       "gameVersion": null
     }
   ],
